@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Event Registration</title>
+<style>
+body{font-family:sans-serif;background:#f0ebf8;margin:0}
+.wrap{max-width:600px;margin:20px auto;padding:10px}
+.card{background:#fff;padding:20px;margin-bottom:15px;border-radius:8px}
+h1{margin:0 0 10px}
+.label{font-weight:bold}
+.req{color:red}
+input,select,textarea{width:100%;padding:8px;margin-top:5px;margin-bottom:10px;border:1px solid #ccc;border-radius:5px}
+.options label{display:block;margin-bottom:5px}
+.btn{background:#673ab7;color:#fff;border:none;padding:10px 20px;border-radius:20px;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+<h1>Event Registration</h1>
+<p>* Required</p>
+</div>
+<form class="card">
+<label class="label">Full Name<span class="req">*</span></label>
+<input type="text" required>
+<label class="label">Email<span class="req">*</span></label>
+<input type="email" required>
+<label class="label">Phone</label>
+<input type="tel" pattern="[0-9]{10}">
+<label class="label">Department<span class="req">*</span></label>
+<select required>
+<option value="">Select</option>
+<option>Computer Science</option><option>IT</option><option>ECE</option><option>Mechanical</option><option>Civil</option>
+</select>
+<label class="label">Year<span class="req">*</span></label>
+<div class="options">
+<label><input type="radio" name="year" required> I Year</label>
+<label><input type="radio" name="year"> II Year</label>
+<label><input type="radio" name="year"> III Year</label>
+<label><input type="radio" name="year"> IV Year</label>
+</div>
+<label class="label">Areas of Interest</label>
+<div class="options">
+<label><input type="checkbox"> AI / ML</label>
+<label><input type="checkbox"> Web Development</label>
+<label><input type="checkbox"> App Development</label>
+<label><input type="checkbox"> Cloud / DevOps</label>
+</div>
+<label class="label">Why join?</label>
+<textarea></textarea>
+<button type="button" class="btn">Submit</button>
+</form>
+</div>
+</body>
+</html>
